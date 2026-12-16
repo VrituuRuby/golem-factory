@@ -19,10 +19,6 @@ run/main_scene="uid://bjys08yol4m85"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
-[autoload]
-
-ItemSpawner="*uid://hdcyc6yn0oa4"
-
 [global_group]
 
 item_pickup=""

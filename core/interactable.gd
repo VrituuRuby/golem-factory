@@ -3,6 +3,6 @@ class_name Interactable
 
 @export var action_name: String = "Work"
 
-func primary_action():
+func action():
 	pass
 
